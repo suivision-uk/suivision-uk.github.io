@@ -1,0 +1,153 @@
+{
+  "settings": {
+    "name": "suivision-uk",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/suivision-favicon.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://suivision-uk.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://suivision-uk.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "r6quaxwqma",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Suivision –  Sui Block Explorer",
+        "meta_descr": "Suivision is a powerful Sui block explorer offering real-time transaction tracking, object-level insights, smart contract visibility, and network analytics.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://suivision.xyz/\"><img src=\"@PROJECT_PATH@/assets/images/suivision.png\" alt=\"suivision\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vakUgqrkdc",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>–&nbsp; Sui Block Explorer&nbsp;</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision</a>: A Powerful Block Explorer for the Sui Blockchain</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">As blockchain ecosystems grow, transparency and accessibility become non-negotiable. For the Sui blockchain, <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>stands out as a fast, intuitive, and feature-rich block explorer designed to help users, developers, and validators understand what’s happening on-chain—clearly and in real time.<br><br>Whether you’re tracking transactions, debugging smart contracts, or simply exploring the Sui network, Suivision offers a reliable window into the blockchain.<br><br><b>What Is <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>?<br></b><br><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>is a dedicated block explorer built specifically for the Sui blockchain, a high-performance Layer 1 known for its object-centric data model and parallel execution. <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>allows users to view, search, and analyze on-chain data such as:<br><br>. Transactions<br><br>. Blocks and epochs<br><br>. Addresses and object states<br><br>. Smart contract activity<br><br>. Validator and network metrics<br><br>By translating raw blockchain data into a human-readable interface, Suivision helps bridge the gap between complex infrastructure and everyday users.<br><br><b>Key Features of <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision</a><br>1. Real-Time Transaction Tracking<br></b><br><b>&nbsp;<a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>enables users to track transactions as they occur on the Sui network. Each transaction view provides detailed information, including execution status, involved objects, gas usage, and timestamps—crucial for developers and power users alike.<br><br><b>2. Object-Centric Visibility<br></b><br>Because Sui uses an object-based model rather than a traditional account model, <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>places strong emphasis on object tracking. Users can inspect object ownership, version history, and state changes, making it easier to understand how assets and smart contracts behave on-chain.<br><br><b>3. Smart Contract Exploration<br></b><br>Developers can explore Move-based smart contracts deployed on Sui through <b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision</a></b>. The explorer surfaces contract metadata and execution details, helping teams debug, audit, and optimize their applications.<br><br><b>4. Validator and Network Insights<br></b><br><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>also provides visibility into the network itself. Users can review validator performance, staking data, and epoch-level metrics to better understand the health and decentralization of the Sui ecosystem.<br><br><b>5. Clean and User-Friendly Interface<br></b><br>One of <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision’s </a>strengths is its usability. The interface is designed to be intuitive for newcomers while still offering the depth required by experienced developers and analysts.<br><br><b>Why <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>Matters in the Sui Ecosystem<br></b><br>Block explorers are more than just informational tools—they are essential infrastructure. Suivision supports the Sui ecosystem by:<br><br>. Enhancing transparency through open access to on-chain data<br><br>. Supporting developers with detailed execution and object-level insights<br><br>. Building trust by allowing anyone to independently verify transactions<br><br>. Encouraging adoption with a smooth onboarding experience for new users<br><br>As Sui continues to grow with DeFi, NFTs, gaming, and enterprise use cases, tools like Suivision play a critical role in making the network understandable and accessible.<br><br><b>Who Should Use <a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a>?<br></b><br>. Developers building and debugging on Sui<br><br>. Traders and investors tracking transactions and asset movements<br><br>. Validators and node operators monitoring network performance<br><br>. Researchers and analysts studying on-chain activity<br><br>. New users learning how the Sui blockchain works<br><br><b>Final Thoughts<br></b><br><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>is more than just a block explorer—it’s a key gateway into the Sui blockchain. By combining real-time data, object-centric insights, and a user-friendly design, it empowers users to explore Sui with confidence and clarity.<br><br>As the Sui ecosystem evolves, <b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>is well-positioned to remain an essential tool for transparency, development, and on-chain discovery.<br><br><br><b>Conclusion</b><br><br><b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>is more than a utility—it is an essential interface between humans and the Sui blockchain. By embracing Sui’s object-centric architecture and providing rich, real-time insights, Suivision empowers users to explore, verify, and build with confidence.<br><br>As Sui continues to mature, <b><a href=\"https://suivision.xyz/\" class=\"text-primary\">Suivision </a></b>will remain a cornerstone of its transparency, usability, and developer experience.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vakUhiXr0T",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
